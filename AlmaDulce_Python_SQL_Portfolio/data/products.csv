@@ -1,0 +1,13 @@
+product_id,product_name,category,base_price_try,unit_cogs_try,requires_cold_chain,target_gender
+SKU_01,Aloe & Oat Gentle Cleanser,Cleansers,520,175,0,Unisex
+SKU_02,Men's Fresh Mint Face Wash,Cleansers,540,180,0,Male
+SKU_03,Botanical Vitamin C Facial Serum,Serums,880,300,1,Unisex
+SKU_04,Honey & Hyaluronic Barrier Serum,Serums,850,290,1,Unisex
+SKU_05,Cold-Pressed Botanical Facial Oil,Serums,820,275,1,Unisex
+SKU_06,Deep Calm Hydrating Cream,Moisturizers,720,245,0,Unisex
+SKU_07,Oil-Control Matte Gel Cream,Moisturizers,700,240,0,Unisex
+SKU_08,Men's After-Shave Soothing Balm,Moisturizers,640,215,0,Male
+SKU_09,Fresh Avocado & Honey Face Mask,Face Masks,590,215,1,Unisex
+SKU_10,Pineapple Enzyme Natural Peeling,Face Masks,560,200,1,Unisex
+SKU_11,Discovery Trial Kit (Women),Trial Kits,290,140,1,Female
+SKU_12,Discovery Trial Kit (Men),Trial Kits,290,140,1,Male
